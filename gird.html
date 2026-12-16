@@ -1,0 +1,111 @@
+<!-- <style>
+    div{
+        display:grid;
+        grid-template-columns: 1fr 2fr ;
+        grid-template-rows: 1fr 3fr 3fr;
+
+    }
+    h1{
+        margin:2px;
+        background-color: green;
+        padding:2px;
+        color:white;
+    }
+</style>
+<div>
+    <h1>one</h1>
+    <h1>two</h1>
+    <h1>three</h1>
+    <h1>four</h1>
+    <h1>five</h1>
+</div> -->
+<style>
+    section{
+        display:grid;
+        grid-template-rows: 1fr 3fr 1fr;
+        width:800px;
+        
+        margin-left: 30%;
+        
+    }
+    .header{
+          background-color: blue;
+          margin-bottom:10px;
+          display:grid;
+    justify-content: center;
+    align-items: center;
+          
+    }
+    .middle{
+        
+        color:white;
+        margin-bottom:10px;
+    }
+   .footer{
+    background-color: green;
+    display:grid;
+    justify-content: center;
+    align-items: center;
+   }
+   .middle{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    justify-content: center;
+    align-items: center;
+
+   }
+   .m1{
+    height: 250px;
+    background-color: rgb(53, 250, 53);
+    margin:5px;
+    color:red;
+    display:grid;
+    justify-content: center;
+    align-items: center;
+   }
+   .m2{
+    height:250px;
+    background-color: rgb(239, 192, 22);
+    margin:5px;
+
+   }
+   .m2-m2{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    color:red;
+    margin-top:100px;
+   }
+   .sa{
+    height: 50px;
+    background-color: yellow;
+    margin:10px;
+    display:grid;
+        justify-content: center;
+    align-items: center;
+   }
+</style>
+<section>
+    <div class="header">
+      Header
+    </div>
+    <div class="middle">
+        
+        <div class="m1">
+          aside
+        </div>
+        <div class="m2">
+          
+           article
+        <div>
+           <div class="m2-m2">
+           <div class="sa">image</div>
+           <div class="sa">image</div>
+           <div class="sa">image</div>
+           </div>
+        </div>
+    </div>
+    <div class="footer">
+        Footer
+    </div>
+
+</section>
