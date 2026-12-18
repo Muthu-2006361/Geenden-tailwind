@@ -10,7 +10,7 @@
     <div class="bg-green-100 p-4 flex items-center justify-between shadow-2xl sticky top-0 z-10 " >
         
             <h1 class="text-2xl">Greenden</h1>
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1" stroke="currentColor" class="w-10 md:hidden cursor-pointer " id="menu" onclick="btn()"  >
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1" stroke="currentColor" class="w-10 md:hidden cursor-pointer " id="menu"   >
   <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" /></svg>
 
             
@@ -124,16 +124,18 @@
         <p class="p-3"> The Standard chunk of Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci earum voluptas velit blanditiis, nesciunt tempora perspiciatis vel reprehenderit. Ad minima incidunt deleniti beatae, itaque cupiditate saepe iste perferendis eum repellat.</p>
         <p class="p-3">&copy; 2026 Greenday.com</p>
     </div>
-
-   <!-- <div class="bg-green-100 fixed z-20 top-0 right-0 md:hidden flex-row" style="height: 100vh;width: 250px;right:-50%" id="bar">
-    <h2 class="hover:underline cursor-pointer">Home</h2>
-    <h2 class="hover:underline cursor-pointer">Product</h2>
-    <h2 class="hover:underline cursor-pointer">Contact</h2>
+   
+   <div class="bg-green-100 fixed z-20 top-0 right-0  transition-all duration-1000 md:hidden " style="height: 100vh;width: 250px;right:-50%" id="bar">
+        <div style="margin-left: 90%;">
+        <h1 class="text-3xl hover: cursor-pointer" id="x">x</h1>
+    </div>
+     <div class="flex flex-col gap-2 ml-10">
+    <a href="index.html"><h2 class="hover:underline cursor-pointer">Home</h2></a>
+    <a href="product.html"><h2 class="hover:underline cursor-pointer">Product</h2></a>
+    <a href="contact.html"><h2 class="hover:underline cursor-pointer">Contact</h2></a>
    </div>
-   <script>
-        function btn(){
-             document.getElementById(`bar`).style.right=0;
-        }
-   </script> -->
+
+   </div>
+  <script src="index.js"></script>
 </body>
 </html>
